@@ -1,0 +1,68 @@
+[
+    {
+        "timestamp": "2026-12-23T18:08:10.731473+00:00",
+        "role": "Broker",
+        "event": "Record Received",
+        "status": "SUCCESS",
+        "details": "Encrypted record received from client_B",
+        "session_id": "5cb4f013b003dd2565ad335ffb425552",
+        "sequence_number": 2,
+        "direction": "B_TO_A",
+        "message": null
+    },
+    {
+        "timestamp": "2026-12-23T18:08:10.735204+00:00",
+        "role": "Client A",
+        "event": "Record Received",
+        "status": "SUCCESS",
+        "details": "Encrypted record received from Broker",
+        "session_id": "5cb4f013b003dd2565ad335ffb425552",
+        "sequence_number": 2,
+        "direction": "B_TO_A",
+        "message": null
+    },
+    {
+        "timestamp": "2026-12-23T18:08:10.750150+00:00",
+        "role": "Client A",
+        "event": "Metadata Validation",
+        "status": "SUCCESS",
+        "details": "Session, sequence and direction are valid",
+        "session_id": "5cb4f013b003dd2565ad335ffb425552",
+        "sequence_number": 2,
+        "direction": "B_TO_A",
+        "message": null
+    },
+    {
+        "timestamp": "2026-12-23T18:08:10.763264+00:00",
+        "role": "Client A",
+        "event": "Authentication",
+        "status": "SUCCESS",
+        "details": "Message authentication succeeded",
+        "session_id": "5cb4f013b003dd2565ad335ffb425552",
+        "sequence_number": 2,
+        "direction": "B_TO_A",
+        "message": null
+    },
+    {
+        "timestamp": "2026-12-23T18:08:10.776489+00:00",
+        "role": "Client A",
+        "event": "Message Accepted",
+        "status": "SUCCESS",
+        "details": "Message authenticated and decoded successfully",
+        "session_id": "5cb4f013b003dd2565ad335ffb425552",
+        "sequence_number": 2,
+        "direction": "B_TO_A",
+        "message": "how are you today"
+    },
+    {
+        "timestamp": "2026-12-23T18:08:10.735204+00:00",
+        "role": "Broker",
+        "event": "Record Forwarded",
+        "status": "SUCCESS",
+        "details": "Record forwarded to client_A",
+        "session_id": "5cb4f013b003dd2565ad335ffb425552",
+        "sequence_number": 2,
+        "direction": "B_TO_A",
+        "message": null
+    }
+]
