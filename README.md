@@ -412,7 +412,7 @@ Developed as an academic cryptography project.
 
 ---
 
-## 📚 References
+##  References
 
 - [RFC 8439 – ChaCha20 and Poly1305 for IETF Protocols](https://www.rfc-editor.org/rfc/rfc8439)
 - [Python Cryptography Documentation](https://cryptography.io/)
